@@ -6,7 +6,7 @@
       </rect>
     </clipPath>
   </defs>
-  <text x="16" y="55" textLength="499.1" lengthAdjust="spacing" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="44" fill="#00eeee" clip-path="url(#type)">Welcome to my space</text>
+  <text x="16" y="55" textLength="499.1" lengthAdjust="spacing" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="44" fill="#00eeee" clip-path="url(#type)">Welcome to my space........</text>
   <rect x="518.1" y="21" width="22" height="40" fill="#00eeee" opacity="0">
     <animate attributeName="opacity" values="0;0;1;0;1;0;1;0" keyTimes="0;0.86;0.88;0.91;0.93;0.96;0.98;1" dur="3.2s" repeatCount="indefinite"/>
   </rect>
