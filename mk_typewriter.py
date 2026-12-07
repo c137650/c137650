@@ -1,6 +1,6 @@
 import io
 
-text = "Welcome to my space"
+text = "Welcome to my space......."
 FS = 44
 CW = FS * 0.6
 N = len(text)
