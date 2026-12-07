@@ -2,8 +2,6 @@
 
 interactive page → https://c137650.github.io/
 
-<br><br>
-
 <div align="center">
   <img src="assets/potato.gif" width="240" alt="">
 </div>
