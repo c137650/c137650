@@ -1,4 +1,4 @@
-<img src="typewriter.svg" alt="Welcome to my space" height="62">
+<img src="typewriter.svg" alt="Welcome to my space......" height="62">
 
 interactive page → https://c137650.github.io/
 
